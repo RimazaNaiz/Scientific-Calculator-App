@@ -14,7 +14,7 @@ Features
 - Mode switching (Basic ↔ Scientific)  
 
 
- [View Live App](https://rimazanaiz.github.io/Calculator-App/)  
+ [View Live App](https://rimazanaiz.github.io/Scientific-Calculator-App/)
 
 Tech Stack
 - HTML5  
